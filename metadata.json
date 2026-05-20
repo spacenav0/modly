@@ -1,0 +1,7 @@
+{
+  "name": "Modly",
+  "description": "Encuentra a los mejores profesionales para tus proyectos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

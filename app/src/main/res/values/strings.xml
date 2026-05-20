@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Modly</string>
+    <string name="welcome_title">Servicios Digitales</string>
+    <string name="welcome_subtitle">Encuentra a los mejores profesionales para tus proyectos</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_register">Soy nuevo</string>
+    <string name="create_account_tip">Al continuar aceptas nuestros términos y privacidad</string>
+</resources>
+
